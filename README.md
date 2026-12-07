@@ -27,6 +27,3 @@ Estudiante de **Ingeniería de Software** en la ULEAM (4.º nivel), en Manta, Ec
 - [Taller CRUD](https://github.com/jeidy04/TALLER-CRUD): gestión de libros con localStorage
 - [Formatos semiestructurados y almacenamiento local](https://github.com/jeidy04/FORMATOS-SEMIESTRUCTURADOS-Y-ALMACENAMIENTO-LOCAL): registro de estudiantes con validaciones
 - [Sistema de registro de datos de clientes](https://github.com/jeidy04/Sistema-de-Registro-de-Datos-de-Clientes)
-
-## Contacto
-[LinkedIn](https://www.linkedin.com/in/jeidy-vera-pilligua-620883438) · 📧 verajeidy36@gmail.com
